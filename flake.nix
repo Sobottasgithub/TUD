@@ -19,7 +19,7 @@
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
 
-      version = "1.0.3";
+      version = "1.0.4";
 
       libtablog = tablog.packages.${system}.lib;
 
