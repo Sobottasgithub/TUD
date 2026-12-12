@@ -32,7 +32,7 @@ namespace tud {
     pfd.fd = socket;
     pfd.events = POLLIN;
 
-    int ret = poll(&pfd, 1, 10000);
+    int ret = poll(&pfd, 1, -1);
 
     if (ret < 0) {
       logger->log(tablog::ERROR, "Poll error");
